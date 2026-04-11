@@ -17,4 +17,4 @@ An asynchronous React.js application that fetches live meteorological data from 
 ## 🚀 Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Siddharth-Tiwari-23/weather_app.git](https://github.com/Siddharth-Tiwari-23/weather_app.git)
+   git clone [https://github.com/Siddharth-Tiwari-23/weather_app.git]
