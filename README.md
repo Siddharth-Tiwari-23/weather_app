@@ -1,16 +1,20 @@
-# React + Vite
+# Real-Time Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An asynchronous React.js application that fetches live meteorological data from the OpenWeatherMap REST API. This project demonstrates modern frontend development practices, including API integration, state management, and dynamic UI rendering.
 
-Currently, two official plugins are available:
+## ✨ Key Features
+- **Live Data Fetching:** Developed an asynchronous module to fetch real-time data using the Fetch API and ES6+ features.
+- **Dynamic Rendering:** Implemented logic to update UI elements and icons based on atmospheric conditions (humidity, wind speed, and temperature).
+- **Error Handling:** Integrated robust input validation and error handling to manage invalid location queries and API rate limits effectively.
+- **Responsive Design:** Optimized with a mobile-first approach for seamless use across all devices.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+- **React.js** (Functional Components & Hooks)
+- **Vite** (Build Tool)
+- **OpenWeatherMap API** (Data Source)
+- **CSS3** (Custom Styling & Flexbox)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Installation & Setup
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Siddharth-Tiwari-23/weather_app.git](https://github.com/Siddharth-Tiwari-23/weather_app.git)
